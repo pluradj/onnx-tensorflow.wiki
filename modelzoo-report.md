@@ -15,9 +15,6 @@ Status | Model | Size | IR | Opset | Validated | Converted
 13 | ./vision/classification/inception_and_googlenet/inception_v1
 14 | ./vision/classification/inception_and_googlenet/inception_v2
 15 | ./vision/classification/mnist
-:ok: | 1 ./vision/classification/mnist/model/mnist-1.onnx | 27K | 3 | 1 | :heavy_check_mark: | :white_check_mark:
-:ok: | 2 ./vision/classification/mnist/model/mnist-7.onnx | 26K | 3 | 7 | :x: | :ballot_box_with_check:
-:ok: | 3 ./vision/classification/mnist/model/mnist-8.onnx | 26K | 3 | 8 | :o: | :negative_squared_cross_mark:
 16 | ./vision/classification/mobilenet
 17 | ./vision/classification/rcnn_ilsvrc13
 18 | ./vision/classification/resnet
@@ -37,6 +34,16 @@ Status | Model | Size | IR | Opset | Validated | Converted
 32 | ./vision/object_detection_segmentation/yolov3
 33 | ./vision/object_detection_segmentation/yolov4
 34 | ./vision/style_transfer/fast_neural_style
+:x: | 1 ./vision/style_transfer/fast_neural_style/model/candy-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
+:ok: | 2 ./vision/style_transfer/fast_neural_style/model/candy-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:x: | 3 ./vision/style_transfer/fast_neural_style/model/mosaic-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
+:ok: | 4 ./vision/style_transfer/fast_neural_style/model/mosaic-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:x: | 5 ./vision/style_transfer/fast_neural_style/model/pointilism-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
+:ok: | 6 ./vision/style_transfer/fast_neural_style/model/pointilism-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:x: | 7 ./vision/style_transfer/fast_neural_style/model/rain-princess-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
+:ok: | 8 ./vision/style_transfer/fast_neural_style/model/rain-princess-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:x: | 9 ./vision/style_transfer/fast_neural_style/model/udnie-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
+:ok: | 10 ./vision/style_transfer/fast_neural_style/model/udnie-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
 35 | ./vision/super_resolution/sub_pixel_cnn_2016
 
 Name | Value
