@@ -15,9 +15,9 @@ Status | Model | Size | IR | Opset | Validated | Converted
 13 | ./vision/classification/inception_and_googlenet/inception_v1
 14 | ./vision/classification/inception_and_googlenet/inception_v2
 15 | ./vision/classification/mnist
-:ok: | 1 ./vision/classification/mnist/model/mnist-1.onnx | 27K | 3 | 1 | :heavy_check_mark: | :heavy_check_mark:
-:ok: | 2 ./vision/classification/mnist/model/mnist-7.onnx | 26K | 3 | 7 | :heavy_check_mark: | :heavy_check_mark:
-:ok: | 3 ./vision/classification/mnist/model/mnist-8.onnx | 26K | 3 | 8 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 1 ./vision/classification/mnist/model/mnist-1.onnx | 27K | 3 | 1 | :heavy_check_mark: | :white_check_mark:
+:ok: | 2 ./vision/classification/mnist/model/mnist-7.onnx | 26K | 3 | 7 | :x: | :ballot_box_with_check:
+:ok: | 3 ./vision/classification/mnist/model/mnist-8.onnx | 26K | 3 | 8 | :o: | :negative_squared_cross_mark:
 16 | ./vision/classification/mobilenet
 17 | ./vision/classification/rcnn_ilsvrc13
 18 | ./vision/classification/resnet
