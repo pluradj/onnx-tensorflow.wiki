@@ -1,6 +1,6 @@
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-1 | ./text/machine_comprehension/bert-squad | ✔️ 
+1 | ./text/machine_comprehension/bert-squad | :heavy_check_mark:
 2 | ./text/machine_comprehension/bidirectional_attention_flow
 3 | ./text/machine_comprehension/gpt-2
 4 | ./text/machine_comprehension/roberta
