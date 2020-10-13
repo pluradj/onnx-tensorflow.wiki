@@ -1,4 +1,4 @@
-# ModelZoo Status
+## Environment
 
 Package | Version
 ---- | -----
@@ -164,7 +164,11 @@ Status | Model | Size | IR | Opset | Validated | Converted
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
 
+## Results
 Value | Count
 ---- | -----
-Model | 35
+Models | 35
 Total | 117
+Passed | 9
+Failed | 9
+Skipped | 99
