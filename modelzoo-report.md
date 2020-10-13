@@ -20,6 +20,12 @@ Status | Model | Size | IR | Opset | Validated | Converted
 18 | ./vision/classification/resnet
 19 | ./vision/classification/shufflenet
 20 | ./vision/classification/squeezenet
+:x: | 1 ./vision/classification/squeezenet/model/squeezenet1.0-3.onnx | 5M | 3 | 3 | :heavy_check_mark: | TypeError: dropout_v2() missing 1 required positional argument: 'rate'
+:x: | 2 ./vision/classification/squeezenet/model/squeezenet1.0-6.onnx | 5M | 3 | 6 | :heavy_check_mark: | TypeError: dropout_v2() missing 1 required positional argument: 'rate'
+:ok: | 3 ./vision/classification/squeezenet/model/squeezenet1.0-7.onnx | 5M | 3 | 7 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 4 ./vision/classification/squeezenet/model/squeezenet1.0-8.onnx | 5M | 3 | 8 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 5 ./vision/classification/squeezenet/model/squeezenet1.0-9.onnx | 5M | 3 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 6 ./vision/classification/squeezenet/model/squeezenet1.1-7.onnx | 5M | 3 | 7 | :heavy_check_mark: | :heavy_check_mark:
 21 | ./vision/classification/vgg
 22 | ./vision/classification/zfnet-512
 23 | ./vision/object_detection_segmentation/duc
@@ -28,8 +34,10 @@ Status | Model | Size | IR | Opset | Validated | Converted
 26 | ./vision/object_detection_segmentation/retinanet
 27 | ./vision/object_detection_segmentation/ssd
 28 | ./vision/object_detection_segmentation/ssd-mobilenetv1
+:x: | 1 ./vision/object_detection_segmentation/ssd-mobilenetv1/model/ssd_mobilenet_v1_10.onnx | 28M | 5 | 10 | :heavy_check_mark: | KeyError: 'const_slice__133'
 29 | ./vision/object_detection_segmentation/tiny-yolov2
 30 | ./vision/object_detection_segmentation/tiny-yolov3
+:x: | 1 ./vision/object_detection_segmentation/tiny-yolov3/model/tiny-yolov3-11.onnx | 34M | 6 | 11 | :heavy_check_mark: | AssertionError: Tried to export a function which references untracked object Tensor("11898:0", shape=(), dtype=resource).TensorFlow objects (e.g. tf.Variable) captured by functions must be tracked by assigning them to an attribute of a tracked object or assigned to an attribute of the main object directly.
 31 | ./vision/object_detection_segmentation/yolov2-coco
 32 | ./vision/object_detection_segmentation/yolov3
 33 | ./vision/object_detection_segmentation/yolov4
