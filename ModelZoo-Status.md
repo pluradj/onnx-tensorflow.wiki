@@ -1,6 +1,6 @@
-:octocat: This page is generated via GitHub Actions. Do not modify manually.
-## Environment
+:octocat: This page is automatically generated via GitHub Actions. Please do not edit manually.
 
+## Environment
 Package | Version
 ---- | -----
 onnx | 1.7.0
