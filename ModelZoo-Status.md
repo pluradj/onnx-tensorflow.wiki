@@ -5,47 +5,42 @@ Package | Version
 ---- | -----
 onnx | 1.7.0
 onnx-tf | 1.6.0
-tensorflow | 2.3.0
+tensorflow | 2.3.1
 
-## 20. squeezenet
+## 1. bert-squad
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1 ./vision/classification/squeezenet/model/squeezenet1.0-3.onnx | 5M | 3 | 3 | :heavy_check_mark: | TypeError: dropout_v2() missing 1 required positional argument: 'rate'
-:x: | 2 ./vision/classification/squeezenet/model/squeezenet1.0-6.onnx | 5M | 3 | 6 | :heavy_check_mark: | TypeError: dropout_v2() missing 1 required positional argument: 'rate'
-:ok: | 3 ./vision/classification/squeezenet/model/squeezenet1.0-7.onnx | 5M | 3 | 7 | :heavy_check_mark: | :heavy_check_mark:
-:ok: | 4 ./vision/classification/squeezenet/model/squeezenet1.0-8.onnx | 5M | 3 | 8 | :heavy_check_mark: | :heavy_check_mark:
-:ok: | 5 ./vision/classification/squeezenet/model/squeezenet1.0-9.onnx | 5M | 3 | 9 | :heavy_check_mark: | :heavy_check_mark:
-:ok: | 6 ./vision/classification/squeezenet/model/squeezenet1.1-7.onnx | 5M | 3 | 7 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 1 ./text/machine_comprehension/bert-squad/model/bertsquad-10.onnx | 416M | 5 | 10 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 2 ./text/machine_comprehension/bert-squad/model/bertsquad-8.onnx | 416M | 5 | 8 | :heavy_check_mark: | :heavy_check_mark:
 
-## 28. ssd-mobilenetv1
+## 2. bidirectional_attention_flow
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1 ./vision/object_detection_segmentation/ssd-mobilenetv1/model/ssd_mobilenet_v1_10.onnx | 28M | 5 | 10 | :heavy_check_mark: | KeyError: 'const_slice__133'
+:x: | 1 ./text/machine_comprehension/bidirectional_attention_flow/model/bidaf-9.onnx | 42M | 4 | 9 | :heavy_check_mark: | BackendIsNotSupposedToImplementIt: CategoryMapper is not implemented.
 
-## 30. tiny-yolov3
+## 3. gpt-2
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1 ./vision/object_detection_segmentation/tiny-yolov3/model/tiny-yolov3-11.onnx | 34M | 6 | 11 | :heavy_check_mark: | AssertionError: Tried to export a function which references untracked object Tensor("11898:0", shape=(), dtype=resource).TensorFlow objects (e.g. tf.Variable) captured by functions must be tracked by assigning them to an attribute of a tracked object or assigned to an attribute of the main object directly.
+:ok: | 1 ./text/machine_comprehension/gpt-2/model/gpt2-10.onnx | 523M | 6 | 10 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 2 ./text/machine_comprehension/gpt-2/model/gpt2-lm-head-10.onnx | 634M | 6 | 10 | :heavy_check_mark: | :heavy_check_mark:
 
-## 34. fast_neural_style
+## 4. roberta
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1 ./vision/style_transfer/fast_neural_style/model/candy-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
-:ok: | 2 ./vision/style_transfer/fast_neural_style/model/candy-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
-:x: | 3 ./vision/style_transfer/fast_neural_style/model/mosaic-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
-:ok: | 4 ./vision/style_transfer/fast_neural_style/model/mosaic-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
-:x: | 5 ./vision/style_transfer/fast_neural_style/model/pointilism-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
-:ok: | 6 ./vision/style_transfer/fast_neural_style/model/pointilism-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
-:x: | 7 ./vision/style_transfer/fast_neural_style/model/rain-princess-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
-:ok: | 8 ./vision/style_transfer/fast_neural_style/model/rain-princess-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
-:x: | 9 ./vision/style_transfer/fast_neural_style/model/udnie-8.onnx | 6M | 4 | 8 | :heavy_check_mark: | TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'
-:ok: | 10 ./vision/style_transfer/fast_neural_style/model/udnie-9.onnx | 6M | 4 | 9 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 1 ./text/machine_comprehension/roberta/model/roberta-base-11.onnx | 476M | 6 | 11 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 2 ./text/machine_comprehension/roberta/model/roberta-sequence-classification-9.onnx | 476M | 6 | 9 | :heavy_check_mark: | :heavy_check_mark:
+
+## 5. t5
+Status | Model | Size | IR | Opset | Validated | Converted
+------ | ----- | ---- | -- | ----- | --------- | ---------
+:ok: | 1 ./text/machine_comprehension/t5/model/t5-decoder-with-lm-head-12.onnx | 620M | 6 | 12 | :heavy_check_mark: | :heavy_check_mark:
+:ok: | 2 ./text/machine_comprehension/t5/model/t5-encoder-12.onnx | 418M | 6 | 12 | :heavy_check_mark: | :heavy_check_mark:
 
 ## Summary
 Value | Count
 ---- | -----
 Models | 35
 Total | 117
-:ok: Passed | 9
-:x: Failed | 9
-:heavy_minus_sign: Skipped | 99
+:ok: Passed | 8
+:x: Failed | 1
+:heavy_minus_sign: Skipped | 108
