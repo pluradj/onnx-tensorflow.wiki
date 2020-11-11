@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([6541212](https://github.com/pluradj/onnx-tensorflow/commit/65412124692ebee8da1d1f4b41cf31e0546d9d56))
+onnx-tf | 1.6.0 ([6c69a51](https://github.com/pluradj/onnx-tensorflow/commit/6c69a51f69325a89a849be1e3c6181619ef7270b))
 tensorflow | 2.3.1
 
 ## Summary
