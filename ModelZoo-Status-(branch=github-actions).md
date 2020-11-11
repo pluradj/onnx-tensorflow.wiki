@@ -1,4 +1,4 @@
-:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([358050741](https://github.com/pluradj/onnx-tensorflow/actions/runs/358050741)). Please do not edit manually.*
+:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([358055420](https://github.com/pluradj/onnx-tensorflow/actions/runs/358055420)). Please do not edit manually.*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([810d835](https://github.com/pluradj/onnx-tensorflow/commit/810d835f580dd7604f7075ea7bae5dea5bf16ff7))
+onnx-tf | 1.6.0 ([e84e0a4](https://github.com/pluradj/onnx-tensorflow/commit/e84e0a43d7438471a020f6dd45d1ef7b026272f5))
 tensorflow | 2.3.1
 
 ## Summary
@@ -15,8 +15,8 @@ Value | Count
 Models | 35
 Total | 117
 :ok: Passed | 0
-:x: Failed | 117
-:heavy_minus_sign: Skipped | 0
+:x: Failed | 0
+:heavy_minus_sign: Skipped | 117
 
 ## Details
 ### 1. bert-squad
