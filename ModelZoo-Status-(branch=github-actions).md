@@ -1,4 +1,4 @@
-:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([358395735](https://github.com/pluradj/onnx-tensorflow/actions/runs/358395735)). Please do not edit manually.*
+:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([358553819](https://github.com/pluradj/onnx-tensorflow/actions/runs/358553819)). Please do not edit manually.*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([10e714e](https://github.com/pluradj/onnx-tensorflow/commit/10e714efd8e598ed61084105106d4bf8289d23f7))
+onnx-tf | 1.6.0 ([d0a5999](https://github.com/pluradj/onnx-tensorflow/commit/d0a59996f1060e3818b9045c95b1cffe3d02549d))
 tensorflow | 2.3.1
 
 ## Summary
@@ -14,7 +14,7 @@ Value | Count
 ---- | -----
 Models | 35
 Total | 117
-:ok: Passed | 0
+:heavy_check_mark: Passed | 0
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 117
