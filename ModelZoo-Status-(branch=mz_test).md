@@ -1,4 +1,4 @@
-:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([362685631](https://github.com/pluradj/onnx-tensorflow/actions/runs/362685631)). Please do not edit manually.*
+:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([363271139](https://github.com/pluradj/onnx-tensorflow/actions/runs/363271139)). Please do not edit manually.*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([caa9c52](https://github.com/pluradj/onnx-tensorflow/commit/caa9c52b44f58d890c4e14c640ae6ae822ac321f))
+onnx-tf | 1.6.0 ([1e8dba7](https://github.com/pluradj/onnx-tensorflow/commit/1e8dba79b99043eb7abfda252c416a51c83eddc9))
 tensorflow | 2.3.1
 
 ## Summary
