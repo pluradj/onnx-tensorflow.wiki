@@ -1,4 +1,4 @@
-:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([362383709](https://github.com/pluradj/onnx-tensorflow/actions/runs/362383709)). Please do not edit manually.*
+:octocat: *This page is automatically generated via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([362685631](https://github.com/pluradj/onnx-tensorflow/actions/runs/362685631)). Please do not edit manually.*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([3885391](https://github.com/pluradj/onnx-tensorflow/commit/3885391c3a0cd79d228d5eebb43adda774ffff20))
+onnx-tf | 1.6.0 ([caa9c52](https://github.com/pluradj/onnx-tensorflow/commit/caa9c52b44f58d890c4e14c640ae6ae822ac321f))
 tensorflow | 2.3.1
 
 ## Summary
@@ -15,8 +15,8 @@ Value | Count
 Models | 35
 Total | 117
 :heavy_check_mark: Passed | 113
-:warning: Limitation | 3
-:x: Failed | 1
+:warning: Limitation | 4
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -323,7 +323,7 @@ vision/object_detection_segmentation/yolov4
 
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1. yolov4.onnx | 246M | 6 | 11 | :ok: | RuntimeError: Resize coordinate_transformation_mode=half_pixel and  mode=nearest is not supported in Tensorflow.
+:warning: | 1. yolov4.onnx | 246M | 6 | 11 | :ok: | OpUnsupportedException: Resize coordinate_transformation_mode=half_pixel and  mode=nearest is not supported in Tensorflow.
 
 ### 34. fast_neural_style
 vision/style_transfer/fast_neural_style
