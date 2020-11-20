@@ -1,4 +1,4 @@
-*Report generated at 2020-11-20T07:51:21Z via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([373855478](https://github.com/pluradj/onnx-tensorflow/actions/runs/373855478)).*
+*Report generated at 2020-11-20T15:15:22Z via [GitHub Actions](https://github.com/pluradj/onnx-tensorflow/actions) ([374515301](https://github.com/pluradj/onnx-tensorflow/actions/runs/374515301)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1031-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Oct 28 2020, 13:48:18)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.6.0 ([a1b5e11](https://github.com/pluradj/onnx-tensorflow/commit/a1b5e11df73b011fb3f935775f8d352b52461e6c))
+onnx-tf | 1.6.0 ([21fc701](https://github.com/pluradj/onnx-tensorflow/commit/21fc7012c2d4b6143ba53dba3293ec992cd64049))
 tensorflow | 2.3.1
 
 ## Summary
@@ -14,9 +14,9 @@ Value | Count
 ---- | -----
 Models | 35
 Total | 117
-:heavy_check_mark: Passed | 113
+:heavy_check_mark: Passed | 115
 :warning: Limitation | 2
-:x: Failed | 2
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -259,14 +259,14 @@ vision/object_detection_segmentation/faster-rcnn
 
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1. FasterRCNN-10.onnx | 160M | 4 | 10 | :ok: | OperatorNotAllowedInGraphError: iterating over `tf.Tensor` is not allowed: AutoGraph did convert this function. This might indicate you are trying to use an unsupported feature.
+:heavy_check_mark: | 1. FasterRCNN-10.onnx | 160M | 4 | 10 | :ok: | :ok:
 
 ### 25. mask-rcnn
 vision/object_detection_segmentation/mask-rcnn
 
 Status | Model | Size | IR | Opset | Validated | Converted
 ------ | ----- | ---- | -- | ----- | --------- | ---------
-:x: | 1. MaskRCNN-10.onnx | 170M | 4 | 10 | :ok: | OperatorNotAllowedInGraphError: iterating over `tf.Tensor` is not allowed: AutoGraph did convert this function. This might indicate you are trying to use an unsupported feature.
+:heavy_check_mark: | 1. MaskRCNN-10.onnx | 170M | 4 | 10 | :ok: | :ok:
 
 ### 26. retinanet
 vision/object_detection_segmentation/retinanet
